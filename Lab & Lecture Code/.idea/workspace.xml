@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="1f69ebbb-f04a-4349-854c-0706ac435244" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Assignment 1/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 1/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 1/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 1/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 1/Assignment 1.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 1/out/production/Assignment 1/Greetings.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 1/src/Greetings.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/Assignment 3.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/bin/Hwk3Part0.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/bin/In.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/bin/UF.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/out/production/Assignment 3/AsciiArt.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/sample1.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/sample2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/src/AsciiArt.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/src/Hwk3Part0.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/src/In.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 3/src/UF.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 4/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 4/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 4/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 4/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 4/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 4/Assignment 4.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 4/src/StringPractice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/Assignment 5.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/out/production/Assignment 5/Exercise2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/out/production/Assignment 5/Exercise3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/out/production/Assignment 5/ResizingArrayList$ArrayIterator.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/out/production/Assignment 5/ResizingArrayList.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/out/production/Assignment 5/TestResizingArray.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/src/Exercise2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/src/Exercise3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/src/Game.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/src/ResizingArrayList.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 5/src/TestResizingArray.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/Assignment 8.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/Assignment 8.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/out/production/Assignment 8/Heapifier.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/src/Car.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/src/Car.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/src/CarMain.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/src/Fraction.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/src/Fraction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/src/FractionMain.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 8/src/Heapifier.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/Assignment 9.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/src/Driver.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/src/FillInTheBlankQuestion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/src/MultipleChoiceQuestion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/src/ObjectiveQuestion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/src/Question.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Assignment 9/src/Test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/Chapter 1.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/AsciiArt.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/Game.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/Game2048$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/Game2048$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/Game2048$State.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/Game2048.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/NewStuff.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/RotatingCube.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/Song.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/Sphere.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/StringPractice.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/Tile.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/bin/hello.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/AsciiArt.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/Game.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/Game2048.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/NewStuff.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/RotatingCube.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/Song.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/Sphere.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/StringPractice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Chapter 1/src/hello.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/Exam 2 Review.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/WhatsPrinted1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/WhatsPrinted2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/WhatsPrinted3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/WhatsPrinted4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray10.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray11.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray12.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray5.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray6.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray7.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray8.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examArray9.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examFiles1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examFiles2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examFiles3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examFiles4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/bin/examFiles5.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/filename.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/WhatsPrinted1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/WhatsPrinted2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/WhatsPrinted3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/WhatsPrinted4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray10.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray11.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray12.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray5.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray6.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray7.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray8.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examArray9.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examFiles1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examFiles2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examFiles3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examFiles4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Exam 2 Review/src/examFiles5.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 10/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 10/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 10/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 10/Lab 10.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 10/bin/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 10/filename.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 10/src/Hangman.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 10/src/test.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 6/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 6/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 6/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 6/Lab 6.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 6/bin/lab7.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 6/bin/webify.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 6/src/lab7.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 6/src/webify.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/Lab 7.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/bin/ArrayPractice.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/bin/ArrayPracticeDebug.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/bin/remove.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/src/ArrayPractice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/src/ArrayPracticeDebug.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 7/src/remove.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/Lab 8.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/bin/Car.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/bin/Car.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/bin/Fraction.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/src/Car.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/src/Car.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 8/src/Fraction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/Lab 9.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/Lab9.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/bin/Driver.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/bin/FillInTheBlankQuestion.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/bin/MultipleChoiceQuestion.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/bin/ObjectiveQuestion.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/bin/Question.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/bin/Test.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/src/Driver.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/src/FillInTheBlankQuestion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/src/MultipleChoiceQuestion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/src/ObjectiveQuestion.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/src/Question.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Lab 9/src/Test.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectId" id="22DQVNbEWWAQnZFcLXifkl6Hfah" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../CIS-1057/Assignments" />
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1f69ebbb-f04a-4349-854c-0706ac435244" name="Changes" comment="" />
+      <created>1639369700797</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1639369700797</updated>
+    </task>
+    <servers />
+  </component>
+</project>
